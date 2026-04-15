@@ -1,0 +1,129 @@
+ytd-download-button-renderer {
+  display: none !important;
+}
+
+.yt-dl-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  margin-left: 8px;
+  border: none;
+  border-radius: 20px;
+  background: #cc0000;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-family: "Roboto", Arial, sans-serif;
+  vertical-align: middle;
+}
+
+.yt-dl-button:hover {
+  background: #aa0000;
+}
+
+.yt-dl-panel {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 12px;
+  margin: 12px 0;
+  overflow: hidden;
+  color: #fff;
+  font-family: "Roboto", Arial, sans-serif;
+  width: 100%;
+  max-width: none;
+  box-sizing: border-box;
+}
+
+.yt-dl-panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background: #222;
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.yt-dl-close {
+  background: none;
+  border: none;
+  color: #aaa;
+  font-size: 22px;
+  cursor: pointer;
+  padding: 0 4px;
+}
+
+.yt-dl-close:hover {
+  color: #fff;
+}
+
+.yt-dl-panel-body {
+  padding: 16px 20px;
+  max-height: none;
+  overflow-y: auto;
+}
+
+.yt-dl-formats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 6px;
+}
+
+.yt-dl-section-title {
+  font-size: 12px;
+  color: #aaa;
+  text-transform: uppercase;
+  margin: 12px 0 6px;
+  letter-spacing: 0.5px;
+}
+
+.yt-dl-section-title:first-child {
+  margin-top: 0;
+}
+
+.yt-dl-format-btn {
+  display: block;
+  width: 100%;
+  padding: 10px 14px;
+  background: #2a2a2a;
+  border: 1px solid #333;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 13px;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.yt-dl-format-btn:hover {
+  background: #383838;
+  border-color: #cc0000;
+}
+
+.yt-dl-format-btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.yt-dl-error {
+  color: #ff6b6b;
+  font-size: 13px;
+  padding: 8px 0;
+}
+
+.yt-dl-spinner {
+  width: 24px;
+  height: 24px;
+  border: 3px solid #333;
+  border-top: 3px solid #cc0000;
+  border-radius: 50%;
+  animation: yt-dl-spin 0.8s linear infinite;
+  margin: 16px auto;
+}
+
+@keyframes yt-dl-spin {
+  to { transform: rotate(360deg); }
+}

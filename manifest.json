@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "YT Downloader",
+  "version": "1.1",
+  "description": "Download YouTube videos with local yt-dlp server",
+  "permissions": ["downloads"],
+  "host_permissions": [
+    "*://www.youtube.com/*",
+    "*://*.googlevideo.com/*",
+    "http://127.0.0.1:18756/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://www.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
